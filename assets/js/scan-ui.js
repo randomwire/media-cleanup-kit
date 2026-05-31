@@ -525,7 +525,7 @@
 					(state.page <= 1 ? '<span class="button disabled">«</span>' : '<a class="button ik-scan-page" href="#" data-page="1">«</a>') + ' ' +
 					(state.page <= 1 ? '<span class="button disabled">‹</span>' : '<a class="button ik-scan-page" href="#" data-page="' + (state.page - 1) + '">‹</a>') +
 					' <span class="paging-input">' +
-						'<input type="number" class="ik-scan-current-page" value="' + state.page + '" min="1" max="' + totalPages + '" size="2" style="width:50px;"> of <span class="total-pages">' + totalPages + '</span>' +
+						'<input type="number" class="ik-scan-current-page" value="' + state.page + '" min="1" max="' + totalPages + '" size="2"> of <span class="total-pages">' + totalPages + '</span>' +
 					'</span> ' +
 					(state.page >= totalPages ? '<span class="button disabled">›</span>' : '<a class="button ik-scan-page" href="#" data-page="' + (state.page + 1) + '">›</a>') + ' ' +
 					(state.page >= totalPages ? '<span class="button disabled">»</span>' : '<a class="button ik-scan-page" href="#" data-page="' + totalPages + '">»</a>') +

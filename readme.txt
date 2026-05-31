@@ -5,7 +5,7 @@ Tags: media, images, cleanup, broken images, attachments
 Requires at least: 5.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.0.44
+Stable tag: 1.0.45
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -81,6 +81,9 @@ Deactivate then delete via WordPress. The plugin's uninstall handler drops both 
 
 == Changelog ==
 
+= 1.0.45 =
+* Admin layout: the unified admin page now fills the available browser width (was capped at 1200px), giving the scan-results tables more room on wide screens. The pagination page-number input is widened and centered so the current page number is no longer clipped behind the number spinner.
+
 = 1.0.44 =
 * Fixed: Attach Unparented Media's "Matches found: X" counter was actually counting every scanned attachment (including no-match ones) instead of only those where a candidate parent was proposed. Delete Unused Files had the same bug for the same reason ("Unused files found" was counting all scanned files including the used ones). Both now report the actionable count via a predicate on the `_items` counter.
 
@@ -147,6 +150,9 @@ Deactivate then delete via WordPress. The plugin's uninstall handler drops both 
 For the full version-by-version history see the `CHANGELOG.md` file in the GitHub repository.
 
 == Upgrade Notice ==
+
+= 1.0.45 =
+Admin layout — the page now fills the available width and the pagination page-number box no longer clips the current page.
 
 = 1.0.44 =
 Bug fix — "Matches found" / "Unused files found" counters now report the actionable count instead of total items scanned.

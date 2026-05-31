@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.0.45 - 2026-05-31
+
+### Fixed
+- **Admin page width and pagination input.** The unified admin page was capped at `max-width: 1200px`, leaving the scan-results tables narrower than the available space on wide screens — the cap is removed so the page fills the admin content width. The pagination "current page" number input carried an inline `width: 50px`, too narrow once the browser's number-spinner arrows are accounted for, so the page number was clipped; sizing moved to CSS (`.ik-scan-current-page`, 60px, centered).
+
 ## 1.0.44 - 2026-05-27
 
 ### Fixed

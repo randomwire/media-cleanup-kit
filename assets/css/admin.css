@@ -1,7 +1,8 @@
 /* Image Kit — Unified Admin Styles */
 
 #image-kit-app {
-	max-width: 1200px;
+	/* Fill the available admin width; the scan-results tables benefit from it. */
+	max-width: none;
 }
 
 /* ── Tab navigation (left sidebar) ── */
@@ -728,6 +729,13 @@ button:disabled {
 .ik-scan-pagination-top,
 .ik-scan-pagination-bottom {
 	margin: 8px 0;
+}
+
+/* Page-number input: wide enough for the value plus the number spinner. */
+.ik-scan-current-page {
+	width: 60px;
+	text-align: center;
+	padding-right: 4px;
 }
 
 .ik-scan-pagination-top .displaying-num,
