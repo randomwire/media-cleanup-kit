@@ -4,7 +4,7 @@
  *
  * Reads the repository URL (Plugin URI) and slug (Text Domain) from the plugin's
  * own header, so this file is identical across all of our GitHub-hosted plugins.
- * Vendored library: includes/plugin-update-checker/ (Plugin Update Checker v5, MIT).
+ * Vendored library: includes/plugin-update-checker/ (Plugin Update Checker v6, MIT).
  *
  * @package randomwire
  */
@@ -35,7 +35,12 @@ if ( ! function_exists( 'randomwire_init_github_updater' ) ) {
 		}
 
 		$slug    = ! empty( $data['slug'] ) ? $data['slug'] : basename( dirname( $main_file ) );
-		$checker = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
+		// Each plugin loads its own copy of the library, and the first plugin to load defines this
+		// function, so use whichever major version is present (plugins update one at a time).
+		$factory = class_exists( '\\YahnisElsts\\PluginUpdateChecker\\v6\\PucFactory' )
+			? '\\YahnisElsts\\PluginUpdateChecker\\v6\\PucFactory'
+			: '\\YahnisElsts\\PluginUpdateChecker\\v5\\PucFactory';
+		$checker = $factory::buildUpdateChecker(
 			rtrim( $data['uri'], '/' ) . '/',
 			$main_file,
 			$slug
