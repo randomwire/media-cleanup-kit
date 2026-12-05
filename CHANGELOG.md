@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.0.46 - 2026-12-05
+
+- Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+- Tested with WordPress 7.1.
+
 ## 1.0.45 - 2026-05-31
 
 ### Fixed

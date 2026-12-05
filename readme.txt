@@ -3,9 +3,9 @@ Contributors: randomwire
 Donate link: https://ko-fi.com/randomwire
 Tags: media, images, cleanup, broken images, attachments
 Requires at least: 5.0
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.45
+Stable tag: 1.0.46
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,10 @@ Deactivate then delete via WordPress. The plugin's uninstall handler drops both 
 6. The shared lightbox showing a before/after compare view.
 
 == Changelog ==
+
+= 1.0.46 =
+* Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+* Tested with WordPress 7.1.
 
 = 1.0.45 =
 * Admin layout: the unified admin page now fills the available browser width (was capped at 1200px), giving the scan-results tables more room on wide screens. The pagination page-number input is widened and centered so the current page number is no longer clipped behind the number spinner.
